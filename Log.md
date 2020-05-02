@@ -7,6 +7,9 @@ This is a general progress log. It contains the item that was completed and who 
 
 Project revived
 
+Referneces:
+* https://bitbucket.org/chromiumembedded/cef-project/src/master/
+
 ----------------------
 ## Everything past this point is phase 1 of UiNotes which is scrapped because WebKitGtk+ is not cross-platform
 
